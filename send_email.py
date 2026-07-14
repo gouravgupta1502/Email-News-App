@@ -10,8 +10,6 @@ def send_email(message):
     receiver = "gouravgupta1603@gmail.com"
     context = ssl.create_default_context()
 
-    #message = f"Subject: Email_News_App{message}"
-
     with smtplib.SMTP_SSL(host, port, context=context) as server:
         server.login(username, password)
         server.sendmail(username, receiver, message)
