@@ -4,8 +4,8 @@ def send_email(message):
     host = "smtp.gmail.com"
     port = 465
 
-    username = "pythonsmtptest31@gmail.com"
-    password = "frvm ytud nwps mzee"
+    username = "email"
+    password = "**** **** **** ****"
 
     receiver = "gouravgupta1603@gmail.com"
     context = ssl.create_default_context()
